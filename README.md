@@ -112,7 +112,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | matplotlib | 3.11.2 |
 | mpl_animators | 1.2.4 |
 | mpmath | 1.3.0 |
-| msgspec | 0.22.0 |
+| msgspec | 0.23.0 |
 | multidict | 6.9.1 |
 | narwhals | 2.29.0 |
 | nbformat | 5.11.1 |
