@@ -51,7 +51,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | asteval | 1.0.10 |
 | astropy | 8.0.3 |
 | astropy_healpix | 2.0.1 |
-| astropy-iers-data | 0.2026.11.23.0.35.53 |
+| astropy-iers-data | 0.2026.11.30.0.36.9 |
 | attrs | 26.1.0 |
 | beautifulsoup4 | 4.15.0 |
 | blinker | 1.9.0 |
@@ -67,7 +67,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | click | 8.5.1 |
 | cloudpickle | 3.1.3 |
 | contourpy | 1.4.0 |
-| coverage | 7.17.5 |
+| coverage | 7.18.0 |
 | cycler | 0.12.1 |
 | dask | 2026.11.0 |
 | dask-image | 2026.5.0 |
@@ -107,7 +107,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | lmfit | 1.3.4 |
 | locket | 1.0.0 |
 | logistro | 2.0.1 |
-| lxml | 6.2.0 |
+| lxml | 6.2.1 |
 | MarkupSafe | 3.0.4 |
 | matplotlib | 3.11.2 |
 | mpl_animators | 1.2.4 |
