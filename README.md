@@ -43,6 +43,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | aiosignal | 1.4.0 |
 | aniso8601 | 10.0.1 |
 | antlr4-python3-runtime | 4.11.1 |
+| anyio | 4.16.0 |
 | asdf | 6.0.0 |
 | asdf-astropy | 0.11.0 |
 | asdf_coordinates_schemas | 0.5.1 |
@@ -58,7 +59,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | boto3 | 1.40.61 |
 | botocore | 1.40.61 |
 | Bottleneck | 1.6.1 |
-| cdasws | 1.8.18 |
+| cdasws | 1.8.19 |
 | cdflib | 1.3.16 |
 | certifi | 2026.11.20 |
 | cftime | 1.6.6.1 |
@@ -72,6 +73,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | dask | 2026.11.0 |
 | dask-image | 2026.5.0 |
 | decorator | 5.3.2 |
+| defusedxml | 0.7.1 |
 | dill | 0.4.1 |
 | donfig | 0.8.1.post1 |
 | drms | 0.9.1 |
@@ -85,9 +87,12 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | geopack | 1.0.13 |
 | Glymur | 0.14.8 |
 | google-crc32c | 1.9.0 |
+| h11 | 0.16.0 |
 | h5netcdf | 1.8.3 |
 | h5py | 3.16.0 |
 | hapiclient | 0.3.3 |
+| httpcore2 | 2.17.0 |
+| httpx2 | 2.17.0 |
 | idna | 3.20 |
 | ImageIO | 2.38.2 |
 | iniconfig | 2.3.1 |
@@ -114,7 +119,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | mpmath | 1.3.0 |
 | msgspec | 0.23.0 |
 | multidict | 6.9.1 |
-| narwhals | 2.29.0 |
+| narwhals | 2.30.0 |
 | nbformat | 5.11.1 |
 | netCDF4 | 1.7.5.1.post1 |
 | networkx | 3.7 |
@@ -122,7 +127,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | numpy | 2.5.5 |
 | opencv-python | 5.1.0.95 |
 | packaging | 26.4 |
-| pandas | 3.1.1 |
+| pandas | 3.1.2 |
 | parfive | 2.3.1 |
 | partd | 1.4.2 |
 | pillow | 13.0.0 |
@@ -177,6 +182,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | toolz | 1.2.0 |
 | tqdm | 4.70.1 |
 | traitlets | 5.16.1 |
+| truststore | 0.10.5 |
 | typing_extensions | 4.16.0 |
 | uncertainties | 3.2.3 |
 | urllib3 | 2.8.0 |
