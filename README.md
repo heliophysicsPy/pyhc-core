@@ -91,8 +91,8 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | h5netcdf | 1.8.3 |
 | h5py | 3.16.0 |
 | hapiclient | 0.3.3 |
-| httpcore2 | 2.17.0 |
-| httpx2 | 2.17.0 |
+| httpcore2 | 2.17.1 |
+| httpx2 | 2.17.1 |
 | idna | 3.20 |
 | ImageIO | 2.38.2 |
 | iniconfig | 2.3.1 |
@@ -106,7 +106,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | jupyter_core | 5.9.1 |
 | kaleido | 1.5.2 |
 | kamodo_ccmc | 26.11.4 |
-| kamodo-core-official | 26.9.1 |
+| kamodo-core-official | 26.12.1 |
 | kiwisolver | 1.5.1 |
 | lazy-loader | 0.6 |
 | lmfit | 1.3.4 |
@@ -188,7 +188,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | urllib3 | 2.8.0 |
 | Werkzeug | 3.1.9 |
 | wrapt | 1.17.3 |
-| xarray | 2026.9.0 |
+| xarray | 2026.12.0 |
 | yarl | 1.25.1 |
 | zarr | 3.4.2 |
 | zeep | 4.3.3 |
