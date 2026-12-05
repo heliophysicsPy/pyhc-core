@@ -45,7 +45,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | antlr4-python3-runtime | 4.11.1 |
 | anyio | 4.16.0 |
 | asdf | 6.0.0 |
-| asdf-astropy | 0.11.0 |
+| asdf-astropy | 0.12.0 |
 | asdf_coordinates_schemas | 0.5.1 |
 | asdf_standard | 1.5.0 |
 | asdf_transform_schemas | 0.6.0 |
