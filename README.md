@@ -85,7 +85,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | frozenlist | 1.8.0 |
 | fsspec | 2026.9.0 |
 | geopack | 1.0.13 |
-| Glymur | 0.14.8 |
+| Glymur | 0.15.0.post2 |
 | google-crc32c | 1.9.1 |
 | h11 | 0.16.0 |
 | h5netcdf | 1.8.3 |
