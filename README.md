@@ -119,7 +119,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | mpmath | 1.3.0 |
 | msgspec | 0.23.0 |
 | multidict | 6.9.1 |
-| narwhals | 2.30.0 |
+| narwhals | 2.31.0 |
 | nbformat | 5.11.1 |
 | netCDF4 | 1.7.5.1.post1 |
 | networkx | 3.7 |
@@ -134,7 +134,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | PIMS | 0.7 |
 | pip | 26.3 |
 | plasmapy | 2026.2.0 |
-| platformdirs | 4.14.9 |
+| platformdirs | 4.14.10 |
 | plotly | 7.2.0 |
 | pluggy | 1.7.0 |
 | portalocker | 4.4.2 |
