@@ -93,7 +93,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | hapiclient | 0.3.3 |
 | httpcore2 | 2.18.1 |
 | httpx2 | 2.18.1 |
-| idna | 3.21 |
+| idna | 3.22 |
 | ImageIO | 2.38.2 |
 | iniconfig | 2.3.1 |
 | isodate | 0.7.2 |
