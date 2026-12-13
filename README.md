@@ -171,12 +171,12 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | simplejson | 4.3.0 |
 | six | 1.17.0 |
 | slicerator | 1.1.0 |
-| soupsieve | 4.1.4 |
+| soupsieve | 4.1.5 |
 | spacepy | 0.8.0 |
 | spiceypy | 8.4.0 |
 | sunpy | 8.0.1 |
 | sympy | 1.14.0 |
-| tifffile | 2026.11.26 |
+| tifffile | 2026.12.12 |
 | tomli | 2.5.0 |
 | tomlkit | 0.15.3 |
 | toolz | 1.2.0 |
