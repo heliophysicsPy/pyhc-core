@@ -88,7 +88,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | Glymur | 0.15.0.post2 |
 | google-crc32c | 1.9.1 |
 | h11 | 0.16.0 |
-| h5netcdf | 1.8.3 |
+| h5netcdf | 1.9.0 |
 | h5py | 3.16.0 |
 | hapiclient | 0.3.3 |
 | httpcore2 | 2.18.1 |
@@ -134,7 +134,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | PIMS | 0.7 |
 | pip | 26.3 |
 | plasmapy | 2026.2.0 |
-| platformdirs | 4.14.10 |
+| platformdirs | 4.15.1 |
 | plotly | 7.2.0 |
 | pluggy | 1.7.0 |
 | portalocker | 4.4.2 |
@@ -154,7 +154,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | pytz | 2026.6 |
 | pyverbplt | 24.9 |
 | PyWavelets | 1.10.0 |
-| PyYAML | 6.0.4 |
+| PyYAML | 6.0.5 |
 | rbamlib | 26.2 |
 | referencing | 0.37.0 |
 | reproject | 0.21.0 |
@@ -185,7 +185,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | truststore | 0.10.5 |
 | typing_extensions | 4.16.0 |
 | uncertainties | 3.2.3 |
-| urllib3 | 2.8.0 |
+| urllib3 | 2.8.1 |
 | Werkzeug | 3.1.9 |
 | wrapt | 1.17.3 |
 | xarray | 2026.12.0 |
