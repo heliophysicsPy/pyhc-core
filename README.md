@@ -137,14 +137,14 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | platformdirs | 4.15.1 |
 | plotly | 7.2.0 |
 | pluggy | 1.7.0 |
-| portalocker | 4.4.2 |
+| portalocker | 4.5.0 |
 | propcache | 0.5.4 |
 | psutil | 7.2.2 |
 | PyAVM | 0.9.10 |
 | pyerfa | 2.0.1.5 |
 | Pygments | 2.21.0 |
 | pyhc-core | 0.0.9 |
-| pyparsing | 3.3.3 |
+| pyparsing | 3.3.4 |
 | pysat | 3.2.2 |
 | pyspedas | 2.3.0 |
 | pytest | 9.2.0 |
@@ -180,7 +180,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | tomli | 2.5.0 |
 | tomlkit | 0.15.3 |
 | toolz | 1.2.0 |
-| tqdm | 4.70.1 |
+| tqdm | 4.70.2 |
 | traitlets | 5.16.1 |
 | truststore | 0.10.5 |
 | typing_extensions | 4.16.0 |
