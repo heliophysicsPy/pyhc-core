@@ -62,7 +62,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | cdasws | 1.8.19 |
 | cdflib | 1.3.16 |
 | certifi | 2026.11.20 |
-| cftime | 1.6.6.1 |
+| cftime | 1.6.7 |
 | charset-normalizer | 3.5.3 |
 | choreographer | 1.4.0 |
 | click | 8.5.1 |
@@ -134,7 +134,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | PIMS | 0.7 |
 | pip | 26.3.1 |
 | plasmapy | 2026.2.0 |
-| platformdirs | 4.15.1 |
+| platformdirs | 4.16.0 |
 | plotly | 7.2.0 |
 | pluggy | 1.7.0 |
 | portalocker | 4.5.0 |
@@ -174,7 +174,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | soupsieve | 4.1.5 |
 | spacepy | 0.8.0 |
 | spiceypy | 8.4.0 |
-| sunpy | 8.0.1 |
+| sunpy | 8.0.2 |
 | sympy | 1.14.0 |
 | tifffile | 2026.12.12 |
 | tomli | 2.5.0 |
