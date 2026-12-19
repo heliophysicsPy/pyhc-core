@@ -121,7 +121,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | multidict | 6.9.1 |
 | narwhals | 2.31.0 |
 | nbformat | 5.11.1 |
-| netCDF4 | 1.7.5.1.post1 |
+| netCDF4 | 1.7.6 |
 | networkx | 3.7 |
 | numcodecs | 0.17.1 |
 | numpy | 2.5.5 |
