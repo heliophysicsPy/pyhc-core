@@ -90,11 +90,11 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | h11 | 0.16.0 |
 | h5netcdf | 1.9.0 |
 | h5py | 3.16.0 |
-| hapiclient | 0.3.3 |
+| hapiclient | 0.3.4 |
 | httpcore2 | 2.18.1 |
 | httpx2 | 2.18.1 |
 | idna | 3.22 |
-| ImageIO | 2.38.2 |
+| ImageIO | 2.39.0 |
 | iniconfig | 2.3.1 |
 | isodate | 0.7.2 |
 | itsdangerous | 2.2.0 |
