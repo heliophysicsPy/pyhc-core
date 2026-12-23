@@ -142,7 +142,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | psutil | 7.2.2 |
 | PyAVM | 0.9.10 |
 | pyerfa | 2.0.1.5 |
-| Pygments | 2.21.0 |
+| Pygments | 2.21.1 |
 | pyhc-core | 0.0.9 |
 | pyparsing | 3.3.4 |
 | pysat | 3.2.2 |
