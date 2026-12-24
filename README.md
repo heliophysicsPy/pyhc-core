@@ -60,7 +60,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | botocore | 1.40.61 |
 | Bottleneck | 1.6.1 |
 | cdasws | 1.8.19 |
-| cdflib | 1.3.16 |
+| cdflib | 1.3.17 |
 | certifi | 2026.11.20 |
 | cftime | 1.6.7 |
 | charset-normalizer | 3.5.3 |
@@ -91,8 +91,8 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | h5netcdf | 1.9.0 |
 | h5py | 3.16.0 |
 | hapiclient | 0.3.4 |
-| httpcore2 | 2.18.1 |
-| httpx2 | 2.18.1 |
+| httpcore2 | 2.18.2 |
+| httpx2 | 2.18.2 |
 | idna | 3.22 |
 | ImageIO | 2.39.0 |
 | iniconfig | 2.3.1 |
@@ -123,7 +123,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | nbformat | 5.11.1 |
 | netCDF4 | 1.7.6 |
 | networkx | 3.7 |
-| numcodecs | 0.17.1 |
+| numcodecs | 0.18.0 |
 | numpy | 2.5.5 |
 | opencv-python | 5.1.0.95 |
 | packaging | 26.4 |
@@ -135,7 +135,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | pip | 26.3.1 |
 | plasmapy | 2026.2.0 |
 | platformdirs | 4.16.0 |
-| plotly | 7.2.0 |
+| plotly | 7.3.0 |
 | pluggy | 1.7.0 |
 | portalocker | 4.5.0 |
 | propcache | 0.5.4 |
@@ -190,5 +190,5 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | wrapt | 1.17.3 |
 | xarray | 2026.12.0 |
 | yarl | 1.25.1 |
-| zarr | 3.4.2 |
+| zarr | 3.5.0 |
 | zeep | 5.0.0 |
