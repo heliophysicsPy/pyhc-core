@@ -161,7 +161,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | requests | 2.34.2 |
 | requests-file | 3.0.1 |
 | requests-toolbelt | 1.0.0 |
-| rpds-py | 2026.9.1 |
+| rpds-py | 2026.12.2 |
 | s3fs | 2026.9.0 |
 | s3transfer | 0.14.0 |
 | scikit-image | 0.26.0 |
