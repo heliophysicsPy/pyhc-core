@@ -68,7 +68,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | click | 8.5.1 |
 | cloudpickle | 3.1.3 |
 | contourpy | 1.4.0 |
-| coverage | 7.18.0 |
+| coverage | 7.18.1 |
 | cycler | 0.12.1 |
 | dask | 2026.11.0 |
 | dask-image | 2026.5.0 |
