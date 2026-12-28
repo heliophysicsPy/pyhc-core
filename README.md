@@ -52,7 +52,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | asteval | 1.0.10 |
 | astropy | 8.0.3 |
 | astropy_healpix | 2.0.1 |
-| astropy-iers-data | 0.2026.12.21.0.35.56 |
+| astropy-iers-data | 0.2026.12.28.0.32.20 |
 | attrs | 26.1.0 |
 | beautifulsoup4 | 4.15.0 |
 | blinker | 1.9.0 |
