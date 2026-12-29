@@ -36,7 +36,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | aioboto3 | 15.5.0 |
 | aiobotocore | 2.25.1 |
 | aiofiles | 25.1.0 |
-| aioftp | 0.28.3 |
+| aioftp | 0.29.0 |
 | aiohappyeyeballs | 2.7.1 |
 | aiohttp | 3.14.5 |
 | aioitertools | 0.13.0 |
@@ -91,8 +91,8 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | h5netcdf | 1.9.0 |
 | h5py | 3.16.0 |
 | hapiclient | 0.3.4 |
-| httpcore2 | 2.18.2 |
-| httpx2 | 2.18.2 |
+| httpcore2 | 2.18.4 |
+| httpx2 | 2.18.4 |
 | idna | 3.22 |
 | ImageIO | 2.39.0 |
 | iniconfig | 2.3.1 |
@@ -124,7 +124,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | netCDF4 | 1.7.6 |
 | networkx | 3.7 |
 | numcodecs | 0.18.0 |
-| numpy | 2.5.5 |
+| numpy | 2.6.0 |
 | opencv-python | 5.1.0.95 |
 | packaging | 26.4 |
 | pandas | 3.1.2 |
@@ -191,4 +191,4 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | xarray | 2026.12.0 |
 | yarl | 1.25.1 |
 | zarr | 3.5.0 |
-| zeep | 5.0.0 |
+| zeep | 5.0.1 |
