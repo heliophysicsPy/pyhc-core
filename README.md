@@ -43,7 +43,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | aiosignal | 1.4.0 |
 | aniso8601 | 10.0.1 |
 | antlr4-python3-runtime | 4.11.1 |
-| anyio | 4.16.0 |
+| anyio | 4.17.0 |
 | asdf | 6.0.0 |
 | asdf-astropy | 0.12.0 |
 | asdf_coordinates_schemas | 0.5.1 |
@@ -79,7 +79,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | drms | 0.9.1 |
 | fastjsonschema | 2.22.3 |
 | Flask | 3.1.3 |
-| flask-cors | 6.0.5 |
+| flask-cors | 6.1.0 |
 | Flask-RESTful | 0.3.10 |
 | fonttools | 4.69.1 |
 | frozenlist | 1.8.0 |
@@ -173,7 +173,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | slicerator | 1.1.0 |
 | soupsieve | 4.1.6 |
 | spacepy | 0.8.0 |
-| spiceypy | 8.4.0 |
+| spiceypy | 8.5.0 |
 | sunpy | 8.0.2 |
 | sympy | 1.14.0 |
 | tifffile | 2026.12.12 |
