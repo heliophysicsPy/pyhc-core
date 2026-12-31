@@ -184,7 +184,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | traitlets | 5.16.1 |
 | truststore | 0.10.5 |
 | typing_extensions | 4.16.0 |
-| uncertainties | 3.2.3 |
+| uncertainties | 3.3.0 |
 | urllib3 | 2.8.1 |
 | Werkzeug | 3.1.9 |
 | wrapt | 1.17.3 |
