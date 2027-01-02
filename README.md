@@ -176,7 +176,7 @@ This table shows the output of running `pip list` after installing `pyhc-core` i
 | spiceypy | 8.5.0 |
 | sunpy | 8.0.2 |
 | sympy | 1.14.0 |
-| tifffile | 2026.12.12 |
+| tifffile | 2027.1.1 |
 | tomli | 2.5.0 |
 | tomlkit | 0.15.3 |
 | toolz | 1.2.0 |
